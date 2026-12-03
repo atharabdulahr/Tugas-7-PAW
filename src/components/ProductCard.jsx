@@ -1,4 +1,4 @@
-git commit -m "feat: tampilkan katalog dengan pencarian, filter, dan favorit"import { useState } from 'react'
+import { useState } from 'react'
 import Button from './Button.jsx'
 import SockIcon from './SockIcon.jsx'
 
